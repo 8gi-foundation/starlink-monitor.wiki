@@ -5,15 +5,8 @@
 | | |
 |---|---|
 | Family | **tooling**: Internal utilities and forks that serve the Foundation's own operations. Nobody outside depends on them. |
-| Status | **incubating**. Created 2026-08-23 with one coherent commit; public, MIT. |
-| Owner | 8TO Rishi |
-| Through-lines | `tl:sovereign` Runs on the person's own machines, owns its memory, depends on no vendor |
-| Visibility | unknown (intent: public) |
-| Licence | unknown (intent: MIT) |
-| Default branch | unknown |
-| Last push | unknown |
-| Open issues / PRs | unknown |
-| Canonical checkout | `~/starlink-monitor` |
+| Status | **transfer-proposed** |
+| Through-lines | none declared |
 
 ## Why this is its own repository
 
@@ -25,7 +18,7 @@ A small standalone macOS utility. Whether it belongs in the Foundation org or th
 
 ## Consumed by
 
-- nothing inside the org depends on this repo
+- nothing inside the org depends on this repository
 
 ## Roadmap
 
@@ -39,4 +32,16 @@ graph LR
   style r_starlink_monitor stroke-width:3px
 ```
 
-Full map: [8GI Org Atlas](https://github.com/8gi-foundation/8gi-governance/blob/main/docs/8GI-ORG-ATLAS.md) and the [ecosystem hub wiki](https://github.com/8gi-foundation/8gi-governance/wiki). Rendered 2026-09-01.
+Solid arrows are runtime, build, deploy, contract, install or template couplings. Dashed arrows are documentation or planned links.
+
+This page is generated from the 8GI Foundation's ecosystem manifest (updated 2026-09-01). Wiki: [starlink-monitor](https://github.com/8gi-foundation/starlink-monitor/wiki).
+
+| Live on GitHub | |
+|---|---|
+| Visibility | public |
+| Licence on GitHub | MIT |
+| Default branch | main |
+| Last push | 2026-08-23 |
+| Open issues / PRs | 0 / 0 |
+
+_Rendered 2026-09-01._

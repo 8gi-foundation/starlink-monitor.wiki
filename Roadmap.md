@@ -1,5 +1,7 @@
 # Roadmap of starlink-monitor
 
-Owner 8TO Rishi. Through-lines: `tl:sovereign`.
+Through-lines: none.
 
 This repository carries no roadmap of its own.
+
+_Rendered 2026-09-01._
