@@ -4,4 +4,4 @@ Through-lines: none.
 
 This repository carries no roadmap of its own.
 
-_Rendered 2026-09-01._
+_Rendered 2026-09-02._
